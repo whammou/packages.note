@@ -2,8 +2,8 @@
 #+TODO: OPEN(y) (e) PROG(g) INTR(q) NEXT(n) | ABRT(a) DONE(f) CLSD(c)
 #+FILETAGS: :typDev:catRefactor:
 
-* OPEN Rework Keybindings :subQtile@Key:
-SCHEDULED: <2026-08-20 Thu>
+* DONE Rework Keybindings :subQtile@Key:
+SCHEDULED: <2026-08-20 Thu> CLOSED: [2026-12-05 Sat 20:23]
 :PROPERTIES:
 :ID: d556223a-1e86-470b-84db-d85b5c98d21b
 :END:
@@ -12,6 +12,49 @@ SCHEDULED: <2026-08-20 Thu>
 Create a keybinding workflow that is less conflicting with =keyd=. Ideally, use qtile =KeyChord= to lessen the need of regular keys. Also use more special keys rather e.g. =Tab=
 #+end_quote
 
+- Run =wlr-which-key= with =mod4=, use:
+#+name: Mod4 runs scripts
+#+begin_src python
+[
+  Key([], "Super_L", lazy.layout.spawn("wlr-which-key"), desc="Spawn"),
+]
+#+end_src
+
+- The package =qtlcmd= is used as communicator between =qtile= and =wlr-which-key=. To use it run =systemctl --user start qtlcmd.service=
+- =qtlcmd.service= config is located at =~/.config/systemd/user/qtlcmd.service=
+
+#+name: Note Admonition - Manage keybinds
+#+begin_quote org
+[!NOTE]
+keys are now manage using =wlr-which-key= instead of =qtile=
+#+end_quote
+
+#+name: Warning Admonition - wlr-which-key quirk
+#+begin_quote org
+[!WARNING]
+If input focus is yanked by another process =wlr-which-key= will stop working and brick the whole system if not somehow get the input focus back
+#+end_quote
+** DONE Navigation keys :subWayland:
+CLOSED: [2026-12-05 Sat 20:36]
+:PROPERTIES:
+:ID: 308a4293-bdde-4b8d-bb10-68df9d86e76d
+:END:
+#+name: Description
+#+begin_quote org
+Navigational keys using native compositor protocol instead of relying on external packages
+#+end_quote
+
+Using =xkb= to define keyboard layout and config via wayland =kb_layout= in compositor
+
+#+name: kb_layout
+#+begin_src python
+"type:keyboard": InputConfig(
+    kb_layout="qtile-ralt-nav",
+    kb_options="caps:swapescape",
+),
+#+end_src
+
+ /qtile-ralt-nav/ lives at =/home/whammou/.config/xkb/symbols/qtile-ralt-nav=
 * OPEN Qtile Refactor :subQtile@Refactor:
 :PROPERTIES:
 :ID: 77ef4faf-9ada-4f2e-90f6-93a806366aa6
