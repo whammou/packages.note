@@ -1,0 +1,233 @@
+#+TODO: TODO(t) (e) DOIN(d) PROG(g) PEND(p) OUTL(o) EXPL(x) FDBK(b) WAIT(w) NEXT(n) IDEA(i) | ABRT(a) PRTL(r) RVIW(v) DONE(f)
+#+OPTIONS: todo:t tags:nil tasks:t ^:nil toc:nil
+#+FILETAGS: :topPackages:typTask:catPlanned:
+
+* PEND Pass Environment Variable ssh :subSsh:
+- *OBJECTIVE:* Pass environment variable through =ssh= session
+- *Reference:* [[https://superuser.com/questions/48783/how-can-i-pass-an-environment-variable-through-an-ssh-command][Pass environment variable @Overflow]]
+* PEND Git Remote Group :subGit:gitsubmodule:
+- *OBJECTIVE:* Check out git remote grouping
+- *Reference:* [[https://stackoverflow.com/questions/3946723/setting-the-right-group-rights-on-a-git-remote-repo][Git remote grouping @Overflow]]
+* PEND Config ntfy Server :subNtfy:NotificationSync:
+:PROPERTIES:
+:ID:       9a7dbd81-b9e2-44ff-83f9-d8cdcc123767
+:END:
+- *OBJECTIVE:* Self-host the =ntfy= server
+- *Reference:* [[https://docs.ntfy.sh/install/][Ntfy.sh install @Blog]]
+* EXPL Local Repos Sync :subGit:subFileSync:FileSync:
+:PROPERTIES:
+:ID:       038b7433-7aa0-425f-a718-0b1ef8fbc11f
+:END:
+- *OBJECTIVE:* Keep =repo= on different =machines= up-to-date on changes
+- *Reference:* [[https://linuxize.com/post/how-to-use-rsync-for-local-and-remote-data-transfer-and-synchronization/][Rsync command on linux @Bloc]]
+* WAIT Git automation :subGit:subFileSync:
+- *OBJECTIVE:* /Automate tasks with git/
+- *References:*
+  + [[https://www.reddit.com/r/git/comments/xvz4he/automating_git_tasks_best_practices/][Automation with git @Reddit]]
+  + [[https://stackoverflow.com/questions/56851561/how-to-automate-git-history-squash-by-date][Squash commit by date @Overflow]]
+** PEND Git Squash Weekly Commits
+- *OBJECTIVE:* Squash every commit done within the week into a =weekly-commit=
+* PEND Notification Format :subDunst:subNotification:
+- *OBJECTIVE:* Format plain-text notifications with =pango= markup
+** PEND Format Orgmode Notification :subOrgmode:
+- *OBJECTIVE:* Format =orgmode-notification= base on =todo-keyword=
+* PEND Tmux URL Hint :subTmux:
+- *OBJECTIVE:* Hint and open =URL= with =tmux=
+- *Reference:* [[https://dev.to/tomoviktor/best-way-to-open-urls-in-your-terminal-via-tmux-595b][Hint and open URL with Tmux @Blog]]
+* DONE Learn Scripting with Rofi :subRofi:
+SCHEDULED: <2026-07-24 Fri> CLOSED: [2026-07-25 Sat 14:16]
+:PROPERTIES:
+:ID:       b4d95356-ad0b-4d28-8d01-efe6a2262752
+:END:
+- *OBJECTIVE:*  Learn how to write scripts for =rofi=
+- *Reference:*  [[https://davatorium.github.io/rofi/current/rofi-script.5/][Rofi Scripting documentation @Blog]]
+- *Check-out:*  [[id:e88ddffd-71b2-41c2-b1e7-6309f8600812][Scripting with Rofi @Org]]
+** DONE Learn Rofi Config :subRofi@Config:
+SCHEDULED: <2026-07-24 Fri> CLOSED: [2026-07-25 Sat 14:16]
+:PROPERTIES:
+:ID: 945c86c9-9065-4e76-838f-83699e0297d9
+:END:
+- *OBJECTIVE:*  Learn to config =rofi=
+- *Reference:*  [[https://github.com/davatorium/rofi/blob/next/CONFIG.md][Rofi config @Github]]
+* PEND Learn qutebrowser Scripting :subQutebrowser:
+- *OBJECTIVE:* Learn =qutebrowser= scripting for better automation
+- *Visit:* [[id:1939461d-8332-40a0-95a4-0e725465ad94][Qutebrowser Scripting @Org]]
+* PEND Re-config Qtile :subQtile:
+- *OBJECTIVE:* Fix the new update bug in config
+- *Reference:* [[https://docs.qtile.org/en/v0.34.0/manual/stacking.html][Stacking priority @Doc]]
+** Get WM Priority on X11
+- *OBJECTIVE:* How to get WM stacking =priority= property on X11
+* PEND Config Opencode Agents :subOpenCode:aiagent:
+- *OBJECTIVE:* Create an agent on =opencode=
+- *Reference:* [[https://opencode.ai/docs/agents/][Opencode AI agent @Doc-agent]]
+* PEND Custom Orgmode Agenda :subOrgmode:opProductivity:
+- *OBJECTIVE:* Custom =orgmode-agenda= for productivity
+- [[https://www.youtube.com/embed/-9rpQA6O3aM][Customize orgmode agenda for productivity @Youtube]]
+* TODO Configuring Chezmoi :subChezmoi:
+- *OBJECTIVE:*  Backing up my =dotfiles= with =chezmoi= /(moving on from stow)/
+- *Reference:*  [[https://www.chezmoi.io/#what-does-chezmoi-do][Chezmoi Documentation @Blog]]
+- *Visit:*      [[id:58910689-be05-4304-8b9b-7d2c03fee002][Managing Dotfiles with Chezmoi @Org]]
+** TODO Chezmoi Integrations
+- *OBJECTIVE:*  Integrate =chezmoi= to current workflow /(including =nvim= and =yazi=)/
+*** TODO Chezmoi Yazi Integration
+- *OBJECTIVE:*  Integrate =chezmoi= into yazi and vice-versa
+- *Reference:*  [[https://github.com/sxyazi/yazi/discussions/1872#discussioncomment-11112852][Yazi chezmoi discussion @Github]]
+** TODO Switching To Chezmoi :subStow:
+- *OBJECTIVE:*  Moving =dotfiles= from =gnu-stow= to =chezmoi=
+*** TODO Create Chezmoi Dest-Dir
+#+name:LOGBOOK
+#+html:<details><summary>LOGBOOK</summary>
+:LOGBOOK:
+- Note taken on [2026-02-04 Wed 03:36] \\
+#+BEGIN_QUOTE markdown
+[!WARNING]
+=~/.config= is directly affecting current config
+Moving files from =~/dotfiles= will affect the config dir. Best solution is to isolate =.config= =dotfiles=. Create a repo independent on config and dotfiles
+#+END_QUOTE
+:END:
+#+html:</details>
+- *OBJECTIVE:*  Create a manageable repo for adding =chezmoi= files
+- *Reference:*  [[https://github.com/twpayne/chezmoi/issues/180][Stow-to-chezmoi @Github-issue]]
+* PEND Integrate Edgy Nvim :subNvim:subNvimEdgy:
+- *OBJECTIVE:*  Managing custom windows position with =edgy.nvim=
+- *Reference:*
+  + [[https://github.com/folke/snacks.nvim/blob/main/docs/terminal.md#edgy-integration][Edgy nvim integrate with Snacks terminal @Github]]
+  + [[https://github.com/folke/edgy.nvim][Edgy.nvim @Github]]
+* PEND Change Default SearXNG Instance :subQutebrowser:
+:PROPERTIES:
+:ID:       ec1db4c5-1de3-43db-b5d6-952c30c8817f
+:END:
+- *OBJECTIVE:*  Change default =searxng= search with on =qutebrowser=
+* TODO Nvim-orgmode Multiple Agenda :subNvim:subOrgmode:
+:PROPERTIES:
+:ID:       7981ea28-2765-4574-a79a-d48b54d262c8
+:END:
+- *OBJECTIVE:*  Allow opening multiple =nvim-orgmode.agenda= sessions
+* TODO [#C] Opencode Agent Orchestration :subOpenCode@Agent@Orchestration:
+:PROPERTIES:
+:ID: 5bfa442c-5a4e-49d4-9feb-356e96a87d8d
+:END:
+- *OBJECTIVE:*  Research on opencode =agent= orchestration
+- *Reference:*  [[https://dev.to/gc-victor/agent-orchestration-in-opencode-3n4k][Agent orchestration in Opencode @Dev-blog]]
+* TODO Managing fzf Config :subFzf@Config:
+SCHEDULED: <2026-12-07 Mon>
+:PROPERTIES:
+:ID: 22b64191-09ab-4524-93a4-8bb965cfd6b2
+:END:
+- *OBJECTIVE:*  How to manage fzf config across different UI
+- *Reference:*  [[https://www.reddit.com/r/commandline/comments/10mfm5b/a_practical_guide_to_fzf_building_a_file_explorer/][Pratical guide to fzf @Reddit]]
+* TODO Improve Plain-text Mail Workflow
+:PROPERTIES:
+:ID: 09479056-0038-438f-ab15-57b400fe8a25
+:END:
+- *OBJECTIVE:*  Workflow with emails
+- /Delegate:/   [[id:1fcbea49-43b6-4376-90be-50c0209b0b79][Plaintext Mail Management @Org]]
+* DONE Config Qtile Default Add Mode :subQtile@QtileBonsai:
+SCHEDULED: <2026-08-12 Wed> CLOSED: [2026-08-12 Wed 15:57]
+:PROPERTIES:
+:ID: 1ced4d71-78cc-4427-842c-7f1e4142355d
+:END:
+- *OBJECTIVE:*  Change the default spawn layout
+* PEND Dunst Ntfy Parser :subDunst:subNtfy:@Parse:
+:PROPERTIES:
+:ID: 36c08b23-12f0-489a-a58f-cbf7a46c24e9
+:END:
+- *OBJECTIVE:*  Parse =ntfy= to work with =dunst=
+- *Reference:*  [[id:5bd5c898-39d2-4490-b111-b8d4c54a4c91][Dunst Handle For Notification with Separate Flow @Task]]
+* PEND Markdown Embed Code Workflow :subMarkdown@LSP:
+:PROPERTIES:
+:ID: 018bbd4f-036a-4e97-9b47-a810c6ccf706
+:END:
+- *OBJECTIVE:*  Config markdown =lsp= workflow to match =nvim-orgmode=
+- *Reference:*  [[id:f02e57fb-8fdf-4ddf-b976-cf4a98b28856][Nvim LSP for Embed Code @Task]]
+* ABRT Managing Assets with Git-annex :subGit@Annex:
+SCHEDULED: <2026-07-02 Thu> CLOSED: [2026-07-02 Thu 21:33]
+:PROPERTIES:
+:ID: 189028cc-bc9c-478c-8338-2765fc1197cb
+:END:
+- *OBJECTIVE:*  Managing =assets/= with =git-annex=
+- *Reference:*  [[https://github.com/git-annex-remote-rclone/git-annex-remote-rclone][Git-annex-remote-rclone setup @Github]]
+- /Delegate:/   [[id:4f9fb432-748f-4f16-8fb3-0ba67a3b242f][Managing Assets @Ref]]
+* DONE Bi-directional Git Repo Sync :subGit@Sync:
+SCHEDULED: <2026-06-17 Wed> CLOSED: [2026-06-17 Wed 01:48]
+:PROPERTIES:
+:ID: d7307e0c-e134-439e-bfa0-8cf6bda8064b
+:END:
+- *OBJECTIVE:*  Syncing repo bi-directionally /optional: config for multiple repos/
+- *Reference:*  [[https://github.com/colonelpanic8/git-sync-rs][Git-sync-rs upstream @Github]]
+- /Delegate:/
+  + [[id:b42b9f9b-d686-439c-bd76-6082787b0e99][Repo Sync @Org]]
+  + [[id:1c195ab5-5250-4992-ab7a-57c29c5f3c66][Bi-directional Syncing @Docs]]
+- /Node:/       [[id:ebbcd95c-3e9a-4ef0-b885-1b5d7f77d22f][Reflow Note Repos @Issue]]
+* PEND Managing Contacts :subKhard:
+:PROPERTIES:
+:ID: 12ac7e50-8892-4e66-b183-f195c806450c
+:END:
+- *OBJECTIVE:*  Managing contacts across platform with self-hosted =khard= instances
+- *Reference:*  [[https://github.com/Kozea/Radicale][Radicale contacts manager server @Github]]
+- /Delegate:/   [[id:ad1eccc7-19a0-433f-9d83-19af21ea77c9][Personal Contacts Management @Enhancement]]
+* PEND Make Webdav Secured :subWebdav@Security:
+:PROPERTIES:
+:ID: ddb3793b-5dea-4311-ba04-c65be3127990
+:END:
+
+- *OBJECTIVE:*  How to make sharing files via webdav secure
+- *Reference:*
+  + [[https://multilogin.com/glossary/proxy-management/][Proxy Management @Multilogin]]
+  + [[https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/][Reverse Proxy @Cloudflare]]
+- /Delegate/  [[id:259ed465-87ce-4373-ac2e-96e21baec17f][Webdav Secured File Sharing @internal]]
+* DONE Opening Files at Specific Spot :subHandlr:
+SCHEDULED: <2026-07-23 Thu> CLOSED: [2026-07-22 Wed 20:16]
+:PROPERTIES:
+:ID: b1b34e5f-adb1-46a0-8e27-4bcfdd3e5744
+:END:
+- *OBJECTIVE:*  Opening files at a specific spot /(or range)/
+- *Reference:*  [[https://www.google.com/search?q=zathura+default+view&udm=50&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cqCQj_06QnZs315LoFmPf5bBLHMJ0vMQmTbuI72DM7jnxvATrUU2Yg9dwuUGnsUHcA8ltRxGSueAm4xbJB7-U9Vk4K2G3aCoTcvC5pL-W3BefkCVPpGn8iTUjYkWJML68uLFgDbatdBtrEzEqYtg9mw56OqisjtLxRIXcbjp4Xhz8JSDqiCMMcWgfwvOZV38vZdSKuQ&aep=10&ntc=1&mstk=AUtExfCf2lazNPYKOXzsQllhTqIbTcTO5-Nj1nAjQk4_-dfz6jUyEGh4pepgJVtJKhqydNTIL1AdscUR--chjYSCV2avrdE5BP3_QmfXREUuhR-X-NkJAu7hE-_LLyn_iae1ZRk0P0c1Y1odunxgk5K_HR4BsCYySEk00JLR0H5htj6bm7z0E5sAF4NQXUrmXKEEyklPmG3yNT8I8dS9f69HUT_pnV1OMbFY-vNKLrotfG_9CcEL8YQF5wDcu4BhMk04c93pejrddvAs4w&aioh=3&csuir=1&mtid=PztLaoOjCNKSseMPyID26Ao&atvm=2][Open File Conversation @Gemini]]
+- /Delegate:/   [[id:ed3f6eb4-8f2c-4715-9af7-ab2b0ae5a633][Open Viewer at Specific Page @issue]]
+* DONE Qtile and Wlr-which-key Master Control :subQtile@subWhichKey:
+SCHEDULED: <2026-12-05 Sat> CLOSED: [2026-12-05 Sat 20:42]
+:PROPERTIES:
+:ID: b13f998c-897f-4e2f-9054-4b151db919f0
+:END:
+#+name:LOGBOOK
+#+html:<details>
+#+html:<summary>LOGBOOK</summary>
+:LOGBOOK:
+- Note taken on [2026-12-05 Sat 20:41] \\
+  Checkout [[id:d556223a-1e86-470b-84db-d85b5c98d21b][Rework Keybindings @Ref]] for implementation details
+:END:
+#+html:</details>
+- *OBJECTIVE:*  Create a master control panel to spawn and control apps
+* TODO Implement Do-not-Disturb Mode :subDunst@DND:
+SCHEDULED: <2026-12-09 Wed>
+:PROPERTIES:
+:ID: 93e7b4f9-7dd9-4c16-ac32-8e8febca75f2
+:END:
+- *OBJECTIVE:*  Implement =do-not-disturb= mode
+- /Delegate:/   [[id:91c5895a-7a28-48d4-b2ce-50826d3f0506][Dunst Do-not-Disturb @Enhancement]]
+** Expose Entry Point
+:PROPERTIES:
+:ID: c46d9f2d-47a1-4443-aecd-8b328a4145aa
+:END:
+- *OBJECTIVE:*  Expose entry point to config for dunst dispatcher
+- /Delegate:/   [[id:0001a1f8-6da2-430f-92e8-ec388e7c6e77][Expose Dispatch Entry Point]]
+* DONE Qtile Focus Steal Exempt :subQtile@Hook:
+SCHEDULED: <2026-10-13 Tue> CLOSED: [2026-10-13 Tue 17:38]
+:PROPERTIES:
+:ID: ca25fbbe-8e8d-4850-999b-8b511b1bfa66
+:END:
+- *OBJECTIVE:*  Allow some windows to steal focus
+* TODO Revert to Using Bash :subBash@Shell:
+SCHEDULED: <2026-12-09 Wed>
+:PROPERTIES:
+:ID: 97adc6b5-a03c-4516-b7df-1ffeaf7fbecd
+:END:
+- *OBJECTIVE:*  Revert to using =bash= instead of =fish= for system unification
+- *Reference:*  [[https://www.google.com/search?q=bach+vi+mode&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2nq-aQnTz_mBV-EZYISbLc-S3LQBbMYAGT8xXTqdTxRg04zS3ruzpNYXVbY3kOqiLf6gKylA7jMY8dv-DKwIq8XO-j9YgESc_f9qCQ4UXKY-MZO-2wWpO890Tbtf-c6wiTAE-vmgI8zGrzut_8wSdcJdmKLnBw&aep=10&ntc=1&sxsrf=APpeQntVdjT8mi3jgU2_hPBx6YvHd0Duag%3A1791887240379&mstk=AUtExfD1piGbSjpGkmnmODfETZ_0bKf37_YpcexBg1NXxLMtyUfvd-CcSSKXCHuOVzvT9RQdwbUT0lXu1Hx9ZN9W3Qpsklx-wwmq_kZ1kDwjJ7gWK6KqArY_UW7ZipM4gM4YT1oLFyVExd1-jzJ43cLx7MWfu7a8ZCyIO7rOKlNy3QOi0Rh6Nsm6EQ0XBZaB2zh0KhTRCzi7V3QpiIIqyRbM2vPDjlCy2FWfT0c9GrzMkITLAxcgoPkAQDdwpmM3cAGB1HZbzqZdCTPhus4HHA8RdpkyLN5ysbTWvicSsRG9UhQlcz9LKb_qwS8j8HSQam28dqD2tV93OzJNog&aioh=3&csuir=1&mtid=nAfOauqVJoLo4-EPmoufgQo&udm=50][Fish vs Bash @Gemini]]
+* TODO Yazi As xdg-desktop-portal-termfilchooser :subYazi:
+SCHEDULED: <2026-12-09 Wed>
+:PROPERTIES:
+:ID: 7670e6c0-9ceb-4dc8-a0ba-07c006befb7b
+:END:
+- *OBJECTIVE:*  replace =xdg-desktop-portal= with =yazi=
+- *Reference:*  [[https://github.com/hunkyburrito/xdg-desktop-portal-termfilechooser?tab=readme-ov-file#using-env][Installation Guide @Github-guide]]
